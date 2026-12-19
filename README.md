@@ -1,129 +1,96 @@
-# Codveda Technologies – Machine Learning Internship
+# Machine Learning Internship – Codveda Technologies
 
-## About the Internship
+This repository contains the projects completed during my Machine Learning Internship at **Codveda Technologies**.
 
-This repository contains machine learning projects completed as part of my **Machine Learning Internship at Codveda Technologies**.
+**Internship Duration:** 22 November 2026 – 22 December 2026
 
+I completed two tasks from each of the three levels: Basic, Intermediate, and Advanced.
 
+## Level 1 – Basic
 
-The internship focuses on implementing machine learning algorithms, working with real-world datasets, data preprocessing, model training, evaluation, and visualization.
-
----
-
-# Level 1 – Basic Tasks
-
-## Task 1: Data Preprocessing
-
-**Dataset:** Iris Dataset
-
-### Work Performed
-- Explored and understood the dataset.
+### Task 1: Data Preprocessing
+- Dataset: Iris Dataset
+- Explored and analyzed the dataset.
 - Checked and handled missing values.
 - Identified and removed duplicate records.
-- Performed categorical data encoding.
-- Split data into training and testing sets.
-- Applied feature standardization.
+- Encoded categorical variables.
+- Performed train-test splitting and feature standardization.
 
-**Notebook:** `Level1_Task1_Data_Preprocessing.ipynb`
-
-## Task 2: Linear Regression
-
-**Dataset:** Boston Housing Dataset
-
-### Work Performed
-- Explored and visualized the dataset.
-- Selected input features and target variable.
-- Split data into training and testing sets.
+### Task 2: Linear Regression
+- Dataset: Boston Housing Dataset
+- Explored and prepared housing data.
 - Implemented a Linear Regression model.
-- Predicted house prices.
-- Evaluated model performance using:
-  - Mean Squared Error (MSE)
-  - Mean Absolute Error (MAE)
-  - R² Score
-- Visualized actual vs. predicted values.
+- Generated predictions.
+- Evaluated performance using MAE, MSE, and R².
+- Visualized actual versus predicted values.
 
-**Notebook:** `Level_1_Task_2_Linear_Regression.ipynb`
+## Level 2 – Intermediate
 
----
+### Task 1: Logistic Regression
+- Dataset: Customer Churn Dataset
+- Prepared training and testing datasets.
+- Encoded categorical features.
+- Handled missing values and performed feature scaling.
+- Implemented Logistic Regression.
+- Evaluated performance using accuracy, precision, recall, F1-score, and confusion matrix.
 
-# Level 2 – Intermediate Tasks
-
-## Task 1: Logistic Regression
-
-**Dataset:** Customer Churn Prediction Dataset
-
-### Work Performed
-- Loaded and explored the customer churn dataset.
-- Checked missing values and duplicate records.
-- Separated input features and target variable.
-- Performed categorical encoding.
-- Applied feature scaling using StandardScaler.
-- Implemented a Logistic Regression classifier.
-- Predicted customer churn.
-- Evaluated the model using:
-  - Accuracy
-  - Precision
-  - Recall
-  - F1-Score
-  - Confusion Matrix
-
-**Notebook:** `Level_2_Task_1_Logistic_Regression.ipynb`
-
-## Task 2: Decision Tree Classification
-
-**Dataset:** Iris Dataset
-
-### Work Performed
-- Explored and prepared the Iris dataset.
-- Separated features and target variable.
-- Split the dataset into training and testing sets.
+### Task 2: Decision Tree
+- Dataset: Iris Dataset
 - Implemented a Decision Tree Classifier.
-- Predicted Iris flower species.
-- Evaluated model performance using:
-  - Accuracy
-  - Precision
-  - Recall
-  - F1-Score
-  - Confusion Matrix
-- Visualized the Decision Tree.
+- Evaluated classification performance.
+- Visualized the decision tree.
 - Analyzed feature importance.
 
-**Notebook:** `Level_2_Task_2_Decision_Tree.ipynb`
+## Level 3 – Advanced
 
----
+### Task 1: Random Forest
+- Dataset: Customer Churn Dataset
+- Implemented a Random Forest Classifier.
+- Used multiple decision trees for classification.
+- Evaluated the model using accuracy, precision, recall, F1-score, and confusion matrix.
+- Visualized feature importance.
 
-# Technologies and Tools Used
+### Task 2: Support Vector Machine (SVM)
+- Dataset: Iris Dataset
+- Implemented an SVM classifier using the RBF kernel.
+- Performed feature scaling using StandardScaler.
+- Generated predictions for Iris flower classes.
+- Evaluated performance using accuracy, precision, recall, F1-score, and confusion matrix.
+- Analyzed support vectors.
 
-- **Programming Language:** Python
-- **Platform:** Google Colab
-- **Libraries:**
-  - Pandas
-  - NumPy
-  - Matplotlib
-  - Seaborn
-  - Scikit-learn
+## Technologies Used
 
----
+- Python
+- Google Colab
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
 
-# Key Learning Outcomes
+
+
+## Learning Outcomes
 
 Through these projects, I gained practical experience in:
 
 - Data cleaning and preprocessing.
-- Exploratory Data Analysis (EDA).
-- Handling numerical and categorical data.
-- Feature encoding and standardization.
-- Supervised machine learning algorithms.
-- Regression and classification techniques.
-- Model training and prediction.
-- Model performance evaluation.
+- Regression and classification algorithms.
+- Model training and evaluation.
+- Feature scaling and encoding.
+- Decision tree and ensemble learning.
+- Support Vector Machines.
 - Data visualization and interpretation.
 
+## GitHub Repository
 
+[View My Machine Learning Internship Projects](https://github.com/Orca2304/-Machine-Learning-Internship.git)
 
-## Author
+## Acknowledgement
 
-Machine Learning Intern  
+I sincerely thank **Codveda Technologies** for providing this internship opportunity and helping me strengthen my practical knowledge of Machine Learning.
+
+**Author:** Machine Learning Intern
 **Codveda Technologies**
 
 
